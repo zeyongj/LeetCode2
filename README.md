@@ -11,6 +11,7 @@
 | [0115-distinct-subsequences](https://github.com/zeyongj/LeetCode2/tree/master/0115-distinct-subsequences) |
 | [0125-valid-palindrome](https://github.com/zeyongj/LeetCode2/tree/master/0125-valid-palindrome) |
 | [0179-largest-number](https://github.com/zeyongj/LeetCode2/tree/master/0179-largest-number) |
+| [0214-shortest-palindrome](https://github.com/zeyongj/LeetCode2/tree/master/0214-shortest-palindrome) |
 | [0227-basic-calculator-ii](https://github.com/zeyongj/LeetCode2/tree/master/0227-basic-calculator-ii) |
 | [0273-integer-to-english-words](https://github.com/zeyongj/LeetCode2/tree/master/0273-integer-to-english-words) |
 | [0282-expression-add-operators](https://github.com/zeyongj/LeetCode2/tree/master/0282-expression-add-operators) |
@@ -1650,6 +1651,7 @@
 ## String Matching
 |  |
 | ------- |
+| [0214-shortest-palindrome](https://github.com/zeyongj/LeetCode2/tree/master/0214-shortest-palindrome) |
 | [0686-repeated-string-match](https://github.com/zeyongj/LeetCode2/tree/master/0686-repeated-string-match) |
 | [0796-rotate-string](https://github.com/zeyongj/LeetCode2/tree/master/0796-rotate-string) |
 | [2185-counting-words-with-a-given-prefix](https://github.com/zeyongj/LeetCode2/tree/master/2185-counting-words-with-a-given-prefix) |
@@ -1859,10 +1861,12 @@
 ## Z Algorithm
 |  |
 | ------- |
+| [0214-shortest-palindrome](https://github.com/zeyongj/LeetCode2/tree/master/0214-shortest-palindrome) |
 | [0686-repeated-string-match](https://github.com/zeyongj/LeetCode2/tree/master/0686-repeated-string-match) |
 ## Knuth–Morris–Pratt Algorithm
 |  |
 | ------- |
+| [0214-shortest-palindrome](https://github.com/zeyongj/LeetCode2/tree/master/0214-shortest-palindrome) |
 | [0686-repeated-string-match](https://github.com/zeyongj/LeetCode2/tree/master/0686-repeated-string-match) |
 ## Boyer–Moore String-Search Algorithm
 |  |
@@ -1935,6 +1939,7 @@
 ## Rolling Hash
 |  |
 | ------- |
+| [0214-shortest-palindrome](https://github.com/zeyongj/LeetCode2/tree/master/0214-shortest-palindrome) |
 | [3934-smallest-unique-subarray](https://github.com/zeyongj/LeetCode2/tree/master/3934-smallest-unique-subarray) |
 ## Suffix Array
 |  |
@@ -1943,5 +1948,10 @@
 ## Hash Function
 |  |
 | ------- |
+| [0214-shortest-palindrome](https://github.com/zeyongj/LeetCode2/tree/master/0214-shortest-palindrome) |
 | [3934-smallest-unique-subarray](https://github.com/zeyongj/LeetCode2/tree/master/3934-smallest-unique-subarray) |
+## Manacher
+|  |
+| ------- |
+| [0214-shortest-palindrome](https://github.com/zeyongj/LeetCode2/tree/master/0214-shortest-palindrome) |
 <!---LeetCode Topics End-->
