@@ -29,6 +29,7 @@
 | [0678-valid-parenthesis-string](https://github.com/zeyongj/LeetCode2/tree/master/0678-valid-parenthesis-string) |
 | [0680-valid-palindrome-ii](https://github.com/zeyongj/LeetCode2/tree/master/0680-valid-palindrome-ii) |
 | [0686-repeated-string-match](https://github.com/zeyongj/LeetCode2/tree/master/0686-repeated-string-match) |
+| [0730-count-different-palindromic-subsequences](https://github.com/zeyongj/LeetCode2/tree/master/0730-count-different-palindromic-subsequences) |
 | [0777-swap-adjacent-in-lr-string](https://github.com/zeyongj/LeetCode2/tree/master/0777-swap-adjacent-in-lr-string) |
 | [0796-rotate-string](https://github.com/zeyongj/LeetCode2/tree/master/0796-rotate-string) |
 | [0819-most-common-word](https://github.com/zeyongj/LeetCode2/tree/master/0819-most-common-word) |
@@ -165,6 +166,7 @@
 | [0486-predict-the-winner](https://github.com/zeyongj/LeetCode2/tree/master/0486-predict-the-winner) |
 | [0583-delete-operation-for-two-strings](https://github.com/zeyongj/LeetCode2/tree/master/0583-delete-operation-for-two-strings) |
 | [0678-valid-parenthesis-string](https://github.com/zeyongj/LeetCode2/tree/master/0678-valid-parenthesis-string) |
+| [0730-count-different-palindromic-subsequences](https://github.com/zeyongj/LeetCode2/tree/master/0730-count-different-palindromic-subsequences) |
 | [0764-largest-plus-sign](https://github.com/zeyongj/LeetCode2/tree/master/0764-largest-plus-sign) |
 | [0773-sliding-puzzle](https://github.com/zeyongj/LeetCode2/tree/master/0773-sliding-puzzle) |
 | [0788-rotated-digits](https://github.com/zeyongj/LeetCode2/tree/master/0788-rotated-digits) |
