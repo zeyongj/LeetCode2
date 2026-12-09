@@ -152,6 +152,7 @@
 | [3863-minimum-operations-to-sort-a-string](https://github.com/zeyongj/LeetCode2/tree/master/3863-minimum-operations-to-sort-a-string) |
 | [3884-first-matching-character-from-both-ends](https://github.com/zeyongj/LeetCode2/tree/master/3884-first-matching-character-from-both-ends) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/zeyongj/LeetCode2/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
+| [4036-lexicographically-largest-string-after-pair-transformations](https://github.com/zeyongj/LeetCode2/tree/master/4036-lexicographically-largest-string-after-pair-transformations) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -577,6 +578,7 @@
 | [3934-smallest-unique-subarray](https://github.com/zeyongj/LeetCode2/tree/master/3934-smallest-unique-subarray) |
 | [3942-minimum-operations-to-sort-a-permutation](https://github.com/zeyongj/LeetCode2/tree/master/3942-minimum-operations-to-sort-a-permutation) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/zeyongj/LeetCode2/tree/master/3946-maximum-number-of-items-from-sale-i) |
+| [4036-lexicographically-largest-string-after-pair-transformations](https://github.com/zeyongj/LeetCode2/tree/master/4036-lexicographically-largest-string-after-pair-transformations) |
 ## Hash Table
 |  |
 | ------- |
@@ -816,6 +818,7 @@
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/zeyongj/LeetCode2/tree/master/3789-minimum-cost-to-acquire-required-items) |
 | [3854-minimum-operations-to-make-array-parity-alternating](https://github.com/zeyongj/LeetCode2/tree/master/3854-minimum-operations-to-make-array-parity-alternating) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/zeyongj/LeetCode2/tree/master/3946-maximum-number-of-items-from-sale-i) |
+| [4036-lexicographically-largest-string-after-pair-transformations](https://github.com/zeyongj/LeetCode2/tree/master/4036-lexicographically-largest-string-after-pair-transformations) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
@@ -1026,6 +1029,7 @@
 | [3702-longest-subsequence-with-non-zero-bitwise-xor](https://github.com/zeyongj/LeetCode2/tree/master/3702-longest-subsequence-with-non-zero-bitwise-xor) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/zeyongj/LeetCode2/tree/master/3841-palindromic-path-queries-in-a-tree) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/zeyongj/LeetCode2/tree/master/3882-minimum-xor-path-in-a-grid) |
+| [4036-lexicographically-largest-string-after-pair-transformations](https://github.com/zeyongj/LeetCode2/tree/master/4036-lexicographically-largest-string-after-pair-transformations) |
 ## Simulation
 |  |
 | ------- |
