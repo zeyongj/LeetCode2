@@ -153,6 +153,7 @@
 | [3863-minimum-operations-to-sort-a-string](https://github.com/zeyongj/LeetCode2/tree/master/3863-minimum-operations-to-sort-a-string) |
 | [3884-first-matching-character-from-both-ends](https://github.com/zeyongj/LeetCode2/tree/master/3884-first-matching-character-from-both-ends) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/zeyongj/LeetCode2/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
+| [3983-subsequence-after-one-replacement](https://github.com/zeyongj/LeetCode2/tree/master/3983-subsequence-after-one-replacement) |
 | [4036-lexicographically-largest-string-after-pair-transformations](https://github.com/zeyongj/LeetCode2/tree/master/4036-lexicographically-largest-string-after-pair-transformations) |
 ## Dynamic Programming
 |  |
@@ -1668,6 +1669,7 @@
 | [3814-maximum-capacity-within-budget](https://github.com/zeyongj/LeetCode2/tree/master/3814-maximum-capacity-within-budget) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/zeyongj/LeetCode2/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 | [3884-first-matching-character-from-both-ends](https://github.com/zeyongj/LeetCode2/tree/master/3884-first-matching-character-from-both-ends) |
+| [3983-subsequence-after-one-replacement](https://github.com/zeyongj/LeetCode2/tree/master/3983-subsequence-after-one-replacement) |
 ## Database
 |  |
 | ------- |
