@@ -132,6 +132,7 @@
 | [3498-reverse-degree-of-a-string](https://github.com/zeyongj/LeetCode2/tree/master/3498-reverse-degree-of-a-string) |
 | [3499-maximize-active-section-with-trade-i](https://github.com/zeyongj/LeetCode2/tree/master/3499-maximize-active-section-with-trade-i) |
 | [3501-maximize-active-section-with-trade-ii](https://github.com/zeyongj/LeetCode2/tree/master/3501-maximize-active-section-with-trade-ii) |
+| [3504-longest-palindrome-after-substring-concatenation-ii](https://github.com/zeyongj/LeetCode2/tree/master/3504-longest-palindrome-after-substring-concatenation-ii) |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/zeyongj/LeetCode2/tree/master/3517-smallest-palindromic-rearrangement-i) |
 | [3518-smallest-palindromic-rearrangement-ii](https://github.com/zeyongj/LeetCode2/tree/master/3518-smallest-palindromic-rearrangement-ii) |
 | [3519-count-numbers-with-non-decreasing-digits](https://github.com/zeyongj/LeetCode2/tree/master/3519-count-numbers-with-non-decreasing-digits) |
@@ -233,6 +234,7 @@
 | [3441-minimum-cost-good-caption](https://github.com/zeyongj/LeetCode2/tree/master/3441-minimum-cost-good-caption) |
 | [3444-minimum-increments-for-target-multiples-in-an-array](https://github.com/zeyongj/LeetCode2/tree/master/3444-minimum-increments-for-target-multiples-in-an-array) |
 | [3459-length-of-longest-v-shaped-diagonal-segment](https://github.com/zeyongj/LeetCode2/tree/master/3459-length-of-longest-v-shaped-diagonal-segment) |
+| [3504-longest-palindrome-after-substring-concatenation-ii](https://github.com/zeyongj/LeetCode2/tree/master/3504-longest-palindrome-after-substring-concatenation-ii) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/zeyongj/LeetCode2/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 | [3519-count-numbers-with-non-decreasing-digits](https://github.com/zeyongj/LeetCode2/tree/master/3519-count-numbers-with-non-decreasing-digits) |
 | [3524-find-x-value-of-array-i](https://github.com/zeyongj/LeetCode2/tree/master/3524-find-x-value-of-array-i) |
@@ -1668,6 +1670,7 @@
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/zeyongj/LeetCode2/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/zeyongj/LeetCode2/tree/master/3302-find-the-lexicographically-smallest-valid-sequence) |
 | [3356-zero-array-transformation-ii](https://github.com/zeyongj/LeetCode2/tree/master/3356-zero-array-transformation-ii) |
+| [3504-longest-palindrome-after-substring-concatenation-ii](https://github.com/zeyongj/LeetCode2/tree/master/3504-longest-palindrome-after-substring-concatenation-ii) |
 | [3534-path-existence-queries-in-a-graph-ii](https://github.com/zeyongj/LeetCode2/tree/master/3534-path-existence-queries-in-a-graph-ii) |
 | [3633-earliest-finish-time-for-land-and-water-rides-i](https://github.com/zeyongj/LeetCode2/tree/master/3633-earliest-finish-time-for-land-and-water-rides-i) |
 | [3635-earliest-finish-time-for-land-and-water-rides-ii](https://github.com/zeyongj/LeetCode2/tree/master/3635-earliest-finish-time-for-land-and-water-rides-ii) |
