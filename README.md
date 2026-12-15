@@ -33,6 +33,7 @@
 | [0777-swap-adjacent-in-lr-string](https://github.com/zeyongj/LeetCode2/tree/master/0777-swap-adjacent-in-lr-string) |
 | [0796-rotate-string](https://github.com/zeyongj/LeetCode2/tree/master/0796-rotate-string) |
 | [0819-most-common-word](https://github.com/zeyongj/LeetCode2/tree/master/0819-most-common-word) |
+| [0830-positions-of-large-groups](https://github.com/zeyongj/LeetCode2/tree/master/0830-positions-of-large-groups) |
 | [0838-push-dominoes](https://github.com/zeyongj/LeetCode2/tree/master/0838-push-dominoes) |
 | [0843-guess-the-word](https://github.com/zeyongj/LeetCode2/tree/master/0843-guess-the-word) |
 | [0844-backspace-string-compare](https://github.com/zeyongj/LeetCode2/tree/master/0844-backspace-string-compare) |
