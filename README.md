@@ -304,6 +304,7 @@
 | [0860-lemonade-change](https://github.com/zeyongj/LeetCode2/tree/master/0860-lemonade-change) |
 | [0874-walking-robot-simulation](https://github.com/zeyongj/LeetCode2/tree/master/0874-walking-robot-simulation) |
 | [0877-stone-game](https://github.com/zeyongj/LeetCode2/tree/master/0877-stone-game) |
+| [0888-fair-candy-swap](https://github.com/zeyongj/LeetCode2/tree/master/0888-fair-candy-swap) |
 | [0889-construct-binary-tree-from-preorder-and-postorder-traversal](https://github.com/zeyongj/LeetCode2/tree/master/0889-construct-binary-tree-from-preorder-and-postorder-traversal) |
 | [0904-fruit-into-baskets](https://github.com/zeyongj/LeetCode2/tree/master/0904-fruit-into-baskets) |
 | [0909-snakes-and-ladders](https://github.com/zeyongj/LeetCode2/tree/master/0909-snakes-and-ladders) |
@@ -611,6 +612,7 @@
 | [0819-most-common-word](https://github.com/zeyongj/LeetCode2/tree/master/0819-most-common-word) |
 | [0854-k-similar-strings](https://github.com/zeyongj/LeetCode2/tree/master/0854-k-similar-strings) |
 | [0874-walking-robot-simulation](https://github.com/zeyongj/LeetCode2/tree/master/0874-walking-robot-simulation) |
+| [0888-fair-candy-swap](https://github.com/zeyongj/LeetCode2/tree/master/0888-fair-candy-swap) |
 | [0889-construct-binary-tree-from-preorder-and-postorder-traversal](https://github.com/zeyongj/LeetCode2/tree/master/0889-construct-binary-tree-from-preorder-and-postorder-traversal) |
 | [0904-fruit-into-baskets](https://github.com/zeyongj/LeetCode2/tree/master/0904-fruit-into-baskets) |
 | [0930-binary-subarrays-with-sum](https://github.com/zeyongj/LeetCode2/tree/master/0930-binary-subarrays-with-sum) |
@@ -715,6 +717,7 @@
 | [0300-longest-increasing-subsequence](https://github.com/zeyongj/LeetCode2/tree/master/0300-longest-increasing-subsequence) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/zeyongj/LeetCode2/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/zeyongj/LeetCode2/tree/master/0852-peak-index-in-a-mountain-array) |
+| [0888-fair-candy-swap](https://github.com/zeyongj/LeetCode2/tree/master/0888-fair-candy-swap) |
 | [1146-snapshot-array](https://github.com/zeyongj/LeetCode2/tree/master/1146-snapshot-array) |
 | [1201-ugly-number-iii](https://github.com/zeyongj/LeetCode2/tree/master/1201-ugly-number-iii) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/zeyongj/LeetCode2/tree/master/1385-find-the-distance-value-between-two-arrays) |
@@ -1220,6 +1223,7 @@
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/zeyongj/LeetCode2/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0628-maximum-product-of-three-numbers](https://github.com/zeyongj/LeetCode2/tree/master/0628-maximum-product-of-three-numbers) |
 | [0768-max-chunks-to-make-sorted-ii](https://github.com/zeyongj/LeetCode2/tree/master/0768-max-chunks-to-make-sorted-ii) |
+| [0888-fair-candy-swap](https://github.com/zeyongj/LeetCode2/tree/master/0888-fair-candy-swap) |
 | [0950-reveal-cards-in-increasing-order](https://github.com/zeyongj/LeetCode2/tree/master/0950-reveal-cards-in-increasing-order) |
 | [0977-squares-of-a-sorted-array](https://github.com/zeyongj/LeetCode2/tree/master/0977-squares-of-a-sorted-array) |
 | [1051-height-checker](https://github.com/zeyongj/LeetCode2/tree/master/1051-height-checker) |
