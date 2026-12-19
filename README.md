@@ -709,6 +709,7 @@
 | [3761-minimum-absolute-distance-between-mirror-pairs](https://github.com/zeyongj/LeetCode2/tree/master/3761-minimum-absolute-distance-between-mirror-pairs) |
 | [3790-smallest-all-ones-multiple](https://github.com/zeyongj/LeetCode2/tree/master/3790-smallest-all-ones-multiple) |
 | [3853-merge-close-characters](https://github.com/zeyongj/LeetCode2/tree/master/3853-merge-close-characters) |
+| [3890-integers-with-multiple-sum-of-two-cubes](https://github.com/zeyongj/LeetCode2/tree/master/3890-integers-with-multiple-sum-of-two-cubes) |
 | [3934-smallest-unique-subarray](https://github.com/zeyongj/LeetCode2/tree/master/3934-smallest-unique-subarray) |
 ## Binary Search
 |  |
@@ -905,6 +906,7 @@
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/zeyongj/LeetCode2/tree/master/3720-lexicographically-smallest-permutation-greater-than-target) |
 | [3737-count-subarrays-with-majority-element-i](https://github.com/zeyongj/LeetCode2/tree/master/3737-count-subarrays-with-majority-element-i) |
 | [3746-minimum-string-length-after-balanced-removals](https://github.com/zeyongj/LeetCode2/tree/master/3746-minimum-string-length-after-balanced-removals) |
+| [3890-integers-with-multiple-sum-of-two-cubes](https://github.com/zeyongj/LeetCode2/tree/master/3890-integers-with-multiple-sum-of-two-cubes) |
 ## Math
 |  |
 | ------- |
@@ -1305,6 +1307,7 @@
 | [3814-maximum-capacity-within-budget](https://github.com/zeyongj/LeetCode2/tree/master/3814-maximum-capacity-within-budget) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/zeyongj/LeetCode2/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 | [3886-sum-of-sortable-integers](https://github.com/zeyongj/LeetCode2/tree/master/3886-sum-of-sortable-integers) |
+| [3890-integers-with-multiple-sum-of-two-cubes](https://github.com/zeyongj/LeetCode2/tree/master/3890-integers-with-multiple-sum-of-two-cubes) |
 ## Stack
 |  |
 | ------- |
@@ -1517,6 +1520,7 @@
 | [3799-word-squares-ii](https://github.com/zeyongj/LeetCode2/tree/master/3799-word-squares-ii) |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/zeyongj/LeetCode2/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 | [3886-sum-of-sortable-integers](https://github.com/zeyongj/LeetCode2/tree/master/3886-sum-of-sortable-integers) |
+| [3890-integers-with-multiple-sum-of-two-cubes](https://github.com/zeyongj/LeetCode2/tree/master/3890-integers-with-multiple-sum-of-two-cubes) |
 ## Union-Find
 |  |
 | ------- |
