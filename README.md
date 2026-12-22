@@ -605,6 +605,7 @@
 | [3903-smallest-stable-index-i](https://github.com/zeyongj/LeetCode2/tree/master/3903-smallest-stable-index-i) |
 | [3904-smallest-stable-index-ii](https://github.com/zeyongj/LeetCode2/tree/master/3904-smallest-stable-index-ii) |
 | [3912-valid-elements-in-an-array](https://github.com/zeyongj/LeetCode2/tree/master/3912-valid-elements-in-an-array) |
+| [3919-minimum-cost-to-move-between-indices](https://github.com/zeyongj/LeetCode2/tree/master/3919-minimum-cost-to-move-between-indices) |
 | [3934-smallest-unique-subarray](https://github.com/zeyongj/LeetCode2/tree/master/3934-smallest-unique-subarray) |
 | [3942-minimum-operations-to-sort-a-permutation](https://github.com/zeyongj/LeetCode2/tree/master/3942-minimum-operations-to-sort-a-permutation) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/zeyongj/LeetCode2/tree/master/3946-maximum-number-of-items-from-sale-i) |
@@ -856,6 +857,7 @@
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/zeyongj/LeetCode2/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/zeyongj/LeetCode2/tree/master/3789-minimum-cost-to-acquire-required-items) |
 | [3854-minimum-operations-to-make-array-parity-alternating](https://github.com/zeyongj/LeetCode2/tree/master/3854-minimum-operations-to-make-array-parity-alternating) |
+| [3919-minimum-cost-to-move-between-indices](https://github.com/zeyongj/LeetCode2/tree/master/3919-minimum-cost-to-move-between-indices) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/zeyongj/LeetCode2/tree/master/3946-maximum-number-of-items-from-sale-i) |
 | [4036-lexicographically-largest-string-after-pair-transformations](https://github.com/zeyongj/LeetCode2/tree/master/4036-lexicographically-largest-string-after-pair-transformations) |
 ## Heap (Priority Queue)
@@ -1163,6 +1165,7 @@
 | [3756-concatenate-non-zero-digits-and-multiply-by-sum-ii](https://github.com/zeyongj/LeetCode2/tree/master/3756-concatenate-non-zero-digits-and-multiply-by-sum-ii) |
 | [3903-smallest-stable-index-i](https://github.com/zeyongj/LeetCode2/tree/master/3903-smallest-stable-index-i) |
 | [3904-smallest-stable-index-ii](https://github.com/zeyongj/LeetCode2/tree/master/3904-smallest-stable-index-ii) |
+| [3919-minimum-cost-to-move-between-indices](https://github.com/zeyongj/LeetCode2/tree/master/3919-minimum-cost-to-move-between-indices) |
 ## Matrix
 |  |
 | ------- |
