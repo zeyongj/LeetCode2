@@ -947,6 +947,7 @@
 | [0478-generate-random-point-in-a-circle](https://github.com/zeyongj/LeetCode2/tree/master/0478-generate-random-point-in-a-circle) |
 | [0486-predict-the-winner](https://github.com/zeyongj/LeetCode2/tree/master/0486-predict-the-winner) |
 | [0628-maximum-product-of-three-numbers](https://github.com/zeyongj/LeetCode2/tree/master/0628-maximum-product-of-three-numbers) |
+| [0672-bulb-switcher-ii](https://github.com/zeyongj/LeetCode2/tree/master/0672-bulb-switcher-ii) |
 | [0788-rotated-digits](https://github.com/zeyongj/LeetCode2/tree/master/0788-rotated-digits) |
 | [0805-split-array-with-same-average](https://github.com/zeyongj/LeetCode2/tree/master/0805-split-array-with-same-average) |
 | [0810-chalkboard-xor-game](https://github.com/zeyongj/LeetCode2/tree/master/0810-chalkboard-xor-game) |
@@ -1053,6 +1054,7 @@
 ## Bit Manipulation
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/zeyongj/LeetCode2/tree/master/0672-bulb-switcher-ii) |
 | [0805-split-array-with-same-average](https://github.com/zeyongj/LeetCode2/tree/master/0805-split-array-with-same-average) |
 | [0810-chalkboard-xor-game](https://github.com/zeyongj/LeetCode2/tree/master/0810-chalkboard-xor-game) |
 | [0868-binary-gap](https://github.com/zeyongj/LeetCode2/tree/master/0868-binary-gap) |
@@ -1407,6 +1409,7 @@
 | [0385-mini-parser](https://github.com/zeyongj/LeetCode2/tree/master/0385-mini-parser) |
 | [0449-serialize-and-deserialize-bst](https://github.com/zeyongj/LeetCode2/tree/master/0449-serialize-and-deserialize-bst) |
 | [0513-find-bottom-left-tree-value](https://github.com/zeyongj/LeetCode2/tree/master/0513-find-bottom-left-tree-value) |
+| [0672-bulb-switcher-ii](https://github.com/zeyongj/LeetCode2/tree/master/0672-bulb-switcher-ii) |
 | [0690-employee-importance](https://github.com/zeyongj/LeetCode2/tree/master/0690-employee-importance) |
 | [0802-find-eventual-safe-states](https://github.com/zeyongj/LeetCode2/tree/master/0802-find-eventual-safe-states) |
 | [0841-keys-and-rooms](https://github.com/zeyongj/LeetCode2/tree/master/0841-keys-and-rooms) |
@@ -1448,6 +1451,7 @@
 | [0433-minimum-genetic-mutation](https://github.com/zeyongj/LeetCode2/tree/master/0433-minimum-genetic-mutation) |
 | [0449-serialize-and-deserialize-bst](https://github.com/zeyongj/LeetCode2/tree/master/0449-serialize-and-deserialize-bst) |
 | [0513-find-bottom-left-tree-value](https://github.com/zeyongj/LeetCode2/tree/master/0513-find-bottom-left-tree-value) |
+| [0672-bulb-switcher-ii](https://github.com/zeyongj/LeetCode2/tree/master/0672-bulb-switcher-ii) |
 | [0690-employee-importance](https://github.com/zeyongj/LeetCode2/tree/master/0690-employee-importance) |
 | [0773-sliding-puzzle](https://github.com/zeyongj/LeetCode2/tree/master/0773-sliding-puzzle) |
 | [0802-find-eventual-safe-states](https://github.com/zeyongj/LeetCode2/tree/master/0802-find-eventual-safe-states) |
