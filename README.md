@@ -599,6 +599,7 @@
 | [3838-weighted-word-mapping](https://github.com/zeyongj/LeetCode2/tree/master/3838-weighted-word-mapping) |
 | [3840-house-robber-v](https://github.com/zeyongj/LeetCode2/tree/master/3840-house-robber-v) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/zeyongj/LeetCode2/tree/master/3841-palindromic-path-queries-in-a-tree) |
+| [3842-toggle-light-bulbs](https://github.com/zeyongj/LeetCode2/tree/master/3842-toggle-light-bulbs) |
 | [3854-minimum-operations-to-make-array-parity-alternating](https://github.com/zeyongj/LeetCode2/tree/master/3854-minimum-operations-to-make-array-parity-alternating) |
 | [3861-minimum-capacity-box](https://github.com/zeyongj/LeetCode2/tree/master/3861-minimum-capacity-box) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/zeyongj/LeetCode2/tree/master/3867-sum-of-gcd-of-formed-pairs) |
@@ -726,6 +727,7 @@
 | [3741-minimum-distance-between-three-equal-elements-ii](https://github.com/zeyongj/LeetCode2/tree/master/3741-minimum-distance-between-three-equal-elements-ii) |
 | [3761-minimum-absolute-distance-between-mirror-pairs](https://github.com/zeyongj/LeetCode2/tree/master/3761-minimum-absolute-distance-between-mirror-pairs) |
 | [3790-smallest-all-ones-multiple](https://github.com/zeyongj/LeetCode2/tree/master/3790-smallest-all-ones-multiple) |
+| [3842-toggle-light-bulbs](https://github.com/zeyongj/LeetCode2/tree/master/3842-toggle-light-bulbs) |
 | [3853-merge-close-characters](https://github.com/zeyongj/LeetCode2/tree/master/3853-merge-close-characters) |
 | [3890-integers-with-multiple-sum-of-two-cubes](https://github.com/zeyongj/LeetCode2/tree/master/3890-integers-with-multiple-sum-of-two-cubes) |
 | [3934-smallest-unique-subarray](https://github.com/zeyongj/LeetCode2/tree/master/3934-smallest-unique-subarray) |
@@ -1128,6 +1130,7 @@
 | [3726-remove-zeros-in-decimal-representation](https://github.com/zeyongj/LeetCode2/tree/master/3726-remove-zeros-in-decimal-representation) |
 | [3834-merge-adjacent-equal-elements](https://github.com/zeyongj/LeetCode2/tree/master/3834-merge-adjacent-equal-elements) |
 | [3838-weighted-word-mapping](https://github.com/zeyongj/LeetCode2/tree/master/3838-weighted-word-mapping) |
+| [3842-toggle-light-bulbs](https://github.com/zeyongj/LeetCode2/tree/master/3842-toggle-light-bulbs) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/zeyongj/LeetCode2/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 ## Prefix Sum
 |  |
@@ -1335,6 +1338,7 @@
 | [3799-word-squares-ii](https://github.com/zeyongj/LeetCode2/tree/master/3799-word-squares-ii) |
 | [3812-minimum-edge-toggles-on-a-tree](https://github.com/zeyongj/LeetCode2/tree/master/3812-minimum-edge-toggles-on-a-tree) |
 | [3814-maximum-capacity-within-budget](https://github.com/zeyongj/LeetCode2/tree/master/3814-maximum-capacity-within-budget) |
+| [3842-toggle-light-bulbs](https://github.com/zeyongj/LeetCode2/tree/master/3842-toggle-light-bulbs) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/zeyongj/LeetCode2/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 | [3886-sum-of-sortable-integers](https://github.com/zeyongj/LeetCode2/tree/master/3886-sum-of-sortable-integers) |
 | [3890-integers-with-multiple-sum-of-two-cubes](https://github.com/zeyongj/LeetCode2/tree/master/3890-integers-with-multiple-sum-of-two-cubes) |
