@@ -172,6 +172,7 @@
 | [0095-unique-binary-search-trees-ii](https://github.com/zeyongj/LeetCode2/tree/master/0095-unique-binary-search-trees-ii) |
 | [0115-distinct-subsequences](https://github.com/zeyongj/LeetCode2/tree/master/0115-distinct-subsequences) |
 | [0174-dungeon-game](https://github.com/zeyongj/LeetCode2/tree/master/0174-dungeon-game) |
+| [0279-perfect-squares](https://github.com/zeyongj/LeetCode2/tree/master/0279-perfect-squares) |
 | [0300-longest-increasing-subsequence](https://github.com/zeyongj/LeetCode2/tree/master/0300-longest-increasing-subsequence) |
 | [0337-house-robber-iii](https://github.com/zeyongj/LeetCode2/tree/master/0337-house-robber-iii) |
 | [0357-count-numbers-with-unique-digits](https://github.com/zeyongj/LeetCode2/tree/master/0357-count-numbers-with-unique-digits) |
@@ -938,6 +939,7 @@
 | [0048-rotate-image](https://github.com/zeyongj/LeetCode2/tree/master/0048-rotate-image) |
 | [0227-basic-calculator-ii](https://github.com/zeyongj/LeetCode2/tree/master/0227-basic-calculator-ii) |
 | [0273-integer-to-english-words](https://github.com/zeyongj/LeetCode2/tree/master/0273-integer-to-english-words) |
+| [0279-perfect-squares](https://github.com/zeyongj/LeetCode2/tree/master/0279-perfect-squares) |
 | [0282-expression-add-operators](https://github.com/zeyongj/LeetCode2/tree/master/0282-expression-add-operators) |
 | [0319-bulb-switcher](https://github.com/zeyongj/LeetCode2/tree/master/0319-bulb-switcher) |
 | [0357-count-numbers-with-unique-digits](https://github.com/zeyongj/LeetCode2/tree/master/0357-count-numbers-with-unique-digits) |
@@ -1452,6 +1454,7 @@
 |  |
 | ------- |
 | [0210-course-schedule-ii](https://github.com/zeyongj/LeetCode2/tree/master/0210-course-schedule-ii) |
+| [0279-perfect-squares](https://github.com/zeyongj/LeetCode2/tree/master/0279-perfect-squares) |
 | [0301-remove-invalid-parentheses](https://github.com/zeyongj/LeetCode2/tree/master/0301-remove-invalid-parentheses) |
 | [0407-trapping-rain-water-ii](https://github.com/zeyongj/LeetCode2/tree/master/0407-trapping-rain-water-ii) |
 | [0433-minimum-genetic-mutation](https://github.com/zeyongj/LeetCode2/tree/master/0433-minimum-genetic-mutation) |
@@ -2012,10 +2015,12 @@
 ## Knapsack Problem
 |  |
 | ------- |
+| [0279-perfect-squares](https://github.com/zeyongj/LeetCode2/tree/master/0279-perfect-squares) |
 | [1449-form-largest-integer-with-digits-that-add-up-to-target](https://github.com/zeyongj/LeetCode2/tree/master/1449-form-largest-integer-with-digits-that-add-up-to-target) |
 ## Complete Knapsack
 |  |
 | ------- |
+| [0279-perfect-squares](https://github.com/zeyongj/LeetCode2/tree/master/0279-perfect-squares) |
 | [1449-form-largest-integer-with-digits-that-add-up-to-target](https://github.com/zeyongj/LeetCode2/tree/master/1449-form-largest-integer-with-digits-that-add-up-to-target) |
 ## Bracket Sequences
 |  |
