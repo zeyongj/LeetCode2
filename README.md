@@ -748,6 +748,7 @@
 | ------- |
 | [0033-search-in-rotated-sorted-array](https://github.com/zeyongj/LeetCode2/tree/master/0033-search-in-rotated-sorted-array) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/zeyongj/LeetCode2/tree/master/0153-find-minimum-in-rotated-sorted-array) |
+| [0278-first-bad-version](https://github.com/zeyongj/LeetCode2/tree/master/0278-first-bad-version) |
 | [0300-longest-increasing-subsequence](https://github.com/zeyongj/LeetCode2/tree/master/0300-longest-increasing-subsequence) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/zeyongj/LeetCode2/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/zeyongj/LeetCode2/tree/master/0852-peak-index-in-a-mountain-array) |
@@ -1788,6 +1789,7 @@
 ## Interactive
 |  |
 | ------- |
+| [0278-first-bad-version](https://github.com/zeyongj/LeetCode2/tree/master/0278-first-bad-version) |
 | [0843-guess-the-word](https://github.com/zeyongj/LeetCode2/tree/master/0843-guess-the-word) |
 ## Game Theory
 |  |
