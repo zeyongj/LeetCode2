@@ -13,6 +13,7 @@
 | [0179-largest-number](https://github.com/zeyongj/LeetCode2/tree/master/0179-largest-number) |
 | [0214-shortest-palindrome](https://github.com/zeyongj/LeetCode2/tree/master/0214-shortest-palindrome) |
 | [0227-basic-calculator-ii](https://github.com/zeyongj/LeetCode2/tree/master/0227-basic-calculator-ii) |
+| [0257-binary-tree-paths](https://github.com/zeyongj/LeetCode2/tree/master/0257-binary-tree-paths) |
 | [0273-integer-to-english-words](https://github.com/zeyongj/LeetCode2/tree/master/0273-integer-to-english-words) |
 | [0282-expression-add-operators](https://github.com/zeyongj/LeetCode2/tree/master/0282-expression-add-operators) |
 | [0301-remove-invalid-parentheses](https://github.com/zeyongj/LeetCode2/tree/master/0301-remove-invalid-parentheses) |
@@ -1399,6 +1400,7 @@
 | [0094-binary-tree-inorder-traversal](https://github.com/zeyongj/LeetCode2/tree/master/0094-binary-tree-inorder-traversal) |
 | [0095-unique-binary-search-trees-ii](https://github.com/zeyongj/LeetCode2/tree/master/0095-unique-binary-search-trees-ii) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/zeyongj/LeetCode2/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
+| [0257-binary-tree-paths](https://github.com/zeyongj/LeetCode2/tree/master/0257-binary-tree-paths) |
 | [0337-house-robber-iii](https://github.com/zeyongj/LeetCode2/tree/master/0337-house-robber-iii) |
 | [0449-serialize-and-deserialize-bst](https://github.com/zeyongj/LeetCode2/tree/master/0449-serialize-and-deserialize-bst) |
 | [0513-find-bottom-left-tree-value](https://github.com/zeyongj/LeetCode2/tree/master/0513-find-bottom-left-tree-value) |
@@ -1427,6 +1429,7 @@
 | [0094-binary-tree-inorder-traversal](https://github.com/zeyongj/LeetCode2/tree/master/0094-binary-tree-inorder-traversal) |
 | [0210-course-schedule-ii](https://github.com/zeyongj/LeetCode2/tree/master/0210-course-schedule-ii) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/zeyongj/LeetCode2/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
+| [0257-binary-tree-paths](https://github.com/zeyongj/LeetCode2/tree/master/0257-binary-tree-paths) |
 | [0337-house-robber-iii](https://github.com/zeyongj/LeetCode2/tree/master/0337-house-robber-iii) |
 | [0385-mini-parser](https://github.com/zeyongj/LeetCode2/tree/master/0385-mini-parser) |
 | [0449-serialize-and-deserialize-bst](https://github.com/zeyongj/LeetCode2/tree/master/0449-serialize-and-deserialize-bst) |
@@ -1512,6 +1515,7 @@
 | ------- |
 | [0022-generate-parentheses](https://github.com/zeyongj/LeetCode2/tree/master/0022-generate-parentheses) |
 | [0095-unique-binary-search-trees-ii](https://github.com/zeyongj/LeetCode2/tree/master/0095-unique-binary-search-trees-ii) |
+| [0257-binary-tree-paths](https://github.com/zeyongj/LeetCode2/tree/master/0257-binary-tree-paths) |
 | [0282-expression-add-operators](https://github.com/zeyongj/LeetCode2/tree/master/0282-expression-add-operators) |
 | [0301-remove-invalid-parentheses](https://github.com/zeyongj/LeetCode2/tree/master/0301-remove-invalid-parentheses) |
 | [0357-count-numbers-with-unique-digits](https://github.com/zeyongj/LeetCode2/tree/master/0357-count-numbers-with-unique-digits) |
@@ -1646,6 +1650,7 @@
 | [0094-binary-tree-inorder-traversal](https://github.com/zeyongj/LeetCode2/tree/master/0094-binary-tree-inorder-traversal) |
 | [0095-unique-binary-search-trees-ii](https://github.com/zeyongj/LeetCode2/tree/master/0095-unique-binary-search-trees-ii) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/zeyongj/LeetCode2/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
+| [0257-binary-tree-paths](https://github.com/zeyongj/LeetCode2/tree/master/0257-binary-tree-paths) |
 | [0337-house-robber-iii](https://github.com/zeyongj/LeetCode2/tree/master/0337-house-robber-iii) |
 | [0449-serialize-and-deserialize-bst](https://github.com/zeyongj/LeetCode2/tree/master/0449-serialize-and-deserialize-bst) |
 | [0513-find-bottom-left-tree-value](https://github.com/zeyongj/LeetCode2/tree/master/0513-find-bottom-left-tree-value) |
